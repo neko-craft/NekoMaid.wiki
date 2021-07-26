@@ -20,7 +20,7 @@ server:
 
 ```yml
 server:
-    # Listen on 2333 port
+    # Listen on Minecraft port
     :minecraft:
         /your/new/path/NekoMaid:
             handler: NekoMaid
