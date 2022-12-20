@@ -5,4 +5,9 @@
 解决方案:
 
 1. 使用公网地址访问
-2. 进入浏览器的 **[chrome://flags/#block-insecure-private-network-requests](chrome://flags/#block-insecure-private-network-requests) (edge: [edge://flags/#block-insecure-private-network-requests](edge://flags/#block-insecure-private-network-requests))** 页面, 将 **Block insecure private network requests** 功能禁用并重启浏览器
+2. 进入浏览器的 **chrome://flags/#unsafely-treat-insecure-origin-as-secure (EDGE浏览器: edge://flags/#unsafely-treat-insecure-origin-as-secure)** 页面, 在 **Insecure origins treated as secure** 功能下方的编辑框中加入下面两个条目并点击右侧的下拉框选择为 **已启用**
+
+```
+http://maid.neko-craft.com
+https://maid.neko-craft.com
+```
